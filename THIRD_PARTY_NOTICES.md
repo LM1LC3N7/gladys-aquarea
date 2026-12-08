@@ -67,3 +67,5 @@ copied from it, and the test fixtures are written for this project.
 
 Apache License 2.0. Read for the mapping choices (cooling offered on every
 HeishaMon heat pump, the extra power block); no code of it is copied.
+
+Aquarea and its logo are trademarks of Panasonic Holdings Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Panasonic Holdings Corporation.

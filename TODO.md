@@ -83,6 +83,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; Panasonic terms of use (https://www.panasonic.com/global/about/terms-of-use.html) prohibit use of its trademarks and logos without permission of the right holder; no logo, trademark notice kept
 - **Hot water ceiling at 65 °C** (Louis's rule, 2026-10-28): option
   `dhw_max_temperature`, 65 °C by default, from 40 to 65 °C, as in the other
   heating modules. Applied to both write paths (HeishaMon was writing up to

@@ -168,3 +168,5 @@ configuration and sums up what it found.
   Panasonic only at a login; the session (tokens) is kept in the volume of the
   integration, never the password.
 - **HeishaMon**: everything stays on your local network.
+
+Aquarea and its logo are trademarks of Panasonic Holdings Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Panasonic Holdings Corporation.

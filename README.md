@@ -123,6 +123,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Panasonic and Aquarea are trademarks of Panasonic Holdings
-Corporation; this project is not affiliated with Panasonic, nor with the
-HeishaMon project.
+Apache-2.0. This project is not affiliated with the HeishaMon project.
+
+Aquarea and its logo are trademarks of Panasonic Holdings Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Panasonic Holdings Corporation.

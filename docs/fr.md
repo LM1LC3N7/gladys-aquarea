@@ -185,3 +185,5 @@ enregistrée et résume ce qu'il a trouvé.
   envoyé à Panasonic qu'à une connexion ; la session (jetons) est gardée dans
   le volume de l'intégration, jamais le mot de passe.
 - **HeishaMon** : tout reste sur votre réseau local.
+
+Aquarea et son logo sont des marques de Panasonic Holdings Corporation. Cette intégration est non officielle, sans lien avec Panasonic Holdings Corporation ni approuvée par Panasonic Holdings Corporation.
